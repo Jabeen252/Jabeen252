@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**Jabeen252/Jabeen252** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hi, I'm Aisha Jabeen! 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile.  
+I’m starting my journey in **Data Science**, **Machine Learning**, and **Python**, and I’m **looking for internship opportunities**.  
+
+---
+
+## About Me
+- Beginner in Data Science and ML
+- Passionate about learning new skills
+- Teaching Mathematics at university level
+- Interested in exploring Python and coding projects
+
+---
+
+## Goals
+- Learn Python programming
+- Understand basics of Data Analysis and ML
+- Build small learning projects
+- Explore open-source contributions
+- Gain hands-on experience through internships
+
+---
+
+## GitHub Stats
+![Jabeen's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jabeen252&show_icons=true&theme=radical)
+
+---
+
+
+## Contact Me
+- Email: ajabeen252@gmail.com
+
+
